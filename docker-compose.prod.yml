@@ -86,7 +86,7 @@ services:
         ipv4_address: 172.29.250.12
 
   waf:
-    image: owasp/modsecurity-crs:4.30.0-nginx-alpine-202610180210@sha256:873ce68a658d2e3b61484a8a24d215f7d15456e7ce5aec5e7114bf000d743365
+    image: owasp/modsecurity-crs:4-nginx-alpine-202612100312@sha256:fb4fa74b2388a21d810f7e4b60b3065060165cf5ab80e2df9dd69ac46030f586
     restart: unless-stopped
     depends_on:
       frontend:
